@@ -1,0 +1,27 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# PDF Processing
+PyMuPDF==1.24.10
+pdfplumber==0.11.4
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# AI - Google Gemini (FREE)
+google-generativeai>=0.8.0
+
+# RAG (local embeddings - no API needed)
+langchain==0.3.1
+langchain-community==0.3.1
+langchain-huggingface==0.1.0
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.1.1
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.27.2
+numpy==1.26.4
+pandas==2.2.3
